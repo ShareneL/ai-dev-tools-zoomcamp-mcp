@@ -1,0 +1,14 @@
+{
+    "mcpServers": {
+        "demo": {
+            "command": "uv",
+            "args": [
+                "--directory",
+                ".",
+                "run",
+                "python",
+                "main.py"
+            ]
+        }
+    }
+}
